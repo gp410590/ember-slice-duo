@@ -5,8 +5,8 @@ Release assets (2026-12-16)
 ---------------------------
 
 A · ChatGPT《元素地牢 · 群星归位》v1.0
-79999bbfebd6e84feedf11ab4d47d8b637771f9bd122d05187d9f2e978fc5b79  元素地牢-群星归位-Windows.zip
-b8aac7575f7b73a1d658ef67ea47b94ba5413cdc3a8aa45202fa63624ef5a356  元素地牢-群星归位-web.zip
+79999bbfebd6e84feedf11ab4d47d8b637771f9bd122d05187d9f2e978fc5b79  ChatGPT-StarlightReturn-Windows.zip
+b8aac7575f7b73a1d658ef67ea47b94ba5413cdc3a8aa45202fa63624ef5a356  ChatGPT-StarlightReturn-web.zip
 
 A · 原始单文件网页（未压缩；仅供核对）
 71ede1e61f19a1eea9d959aad3f78d5337cd8bf065e89a45c0abb6d7f7fc23bd  元素地牢-群星归位.html
