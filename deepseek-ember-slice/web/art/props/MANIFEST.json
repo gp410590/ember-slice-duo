@@ -1,0 +1,82 @@
+{
+  "set": "props-f0",
+  "version": 2,
+  "created": "2026-12-13",
+  "source": "豆包 2.1 Pro（高）· 工作模式 · 文生图直出 1536x1536 → 本地管线（抠底 / 补洞 / 深色描边+亮边 / 提亮 / 按显示宽高比缩放 / 居中）",
+  "pipeline": "_raw/finish_prop.py raw.png out.png aspect_w aspect_h [gain] [offset] [gamma]",
+  "canvas": "256x256，透明背景；主体最大边 216，bbox 中心 (127.5,127.5)（与规范 (128,128) 差 0.5px）",
+  "outline": "外圈 4px 深色 (20,18,36) + 外 1px 亮边（主体均值 ×1.3）",
+  "lumaNote": "地板实测 sRGB 明度均值 92.8（RGB 86.7/88.8/149.4，相对亮度 0.1131）。两套版本：主版本按派单的『对比度 ≥3:1』做（WCAG 3.13–3.48，同时落在 1.6–2.2× 明度带内）；alt_punchy/ 是同一张图的『内部对比优先』版（WCAG 2.24–2.73），掉出 3:1 但在浅色地板上看起来更跳。选哪套由总控定。",
+  "props": [
+    {
+      "name": "chest",
+      "file": "chest.png",
+      "displaySize": [56, 44],
+      "aspect": 1.2727,
+      "bbox": {"w": 216, "h": 170, "center": [127.5, 127.5]},
+      "luma": 179.9,
+      "wcagVsFloor": 3.24,
+      "gain": [1.2, 18],
+      "postprocess": "HSV 明度 V 曲线提亮（保色相保饱和），目标明度 188",
+      "alt_punchy": {"luma": 161.7, "wcagVsFloor": 2.61},
+      "raw": "_raw/raw_chest.png",
+      "note": "正俯视木箱：三块板 + 两道金箍 + 四角金包角 + 前缘金锁扣，顶部日字可见。"
+    },
+    {
+      "name": "fire",
+      "file": "fire.png",
+      "displaySize": [64, 64],
+      "aspect": 1.0,
+      "bbox": {"w": 216, "h": 216, "center": [127.5, 127.5]},
+      "luma": 176.7,
+      "wcagVsFloor": 3.13,
+      "gain": [1.55, 24],
+      "postprocess": "先提亮再饱和度 ×1.4；主版本再叠加 HSV 明度 V 曲线到 188",
+      "alt_punchy": {"luma": 149.1, "wcagVsFloor": 2.24},
+      "raw": "_raw/raw_fire.png",
+      "note": "顶视篝火：4 根交叉柴 + 中心白黄火球 + 四瓣焰。豆包连出 4 次正面立焰，最后靠『扁平火团徽章 / 星号笔画』的说法才拿到顶视。"
+    },
+    {
+      "name": "shrine",
+      "file": "shrine.png",
+      "displaySize": [56, 80],
+      "aspect": 0.7,
+      "bbox": {"w": 151, "h": 216, "center": [128.0, 127.5]},
+      "luma": 188.0,
+      "wcagVsFloor": 3.42,
+      "gain": [1.05, 6, 0.70],
+      "postprocess": "gamma 0.70 提亮 + HSV 明度 V 曲线到 188",
+      "alt_punchy": {"luma": 164.5, "wcagVsFloor": 2.62},
+      "raw": "_raw/raw_shrine.png",
+      "note": "竖长方形石祭坛：回字形石台座 + 凹槽 + 竖长发光青玉柱 + 四角石墩。纯 gain 会把玉柱中心烧成死白，所以先 gamma。"
+    },
+    {
+      "name": "shopstall",
+      "file": "shopstall.png",
+      "displaySize": [64, 48],
+      "aspect": 1.3333,
+      "bbox": {"w": 216, "h": 162, "center": [127.5, 127.5]},
+      "luma": 178.4,
+      "wcagVsFloor": 3.17,
+      "gain": [1.32, 16],
+      "postprocess": "HSV 明度 V 曲线提亮到 188",
+      "alt_punchy": {"luma": 153.2, "wcagVsFloor": 2.34},
+      "raw": "_raw/raw_shopstall.png",
+      "note": "商店摊位顶视：木柜台 + 后侧布招牌（只见顶边与一条薄正面）+ 台面杂物（瓶/方块/卷布/钱袋）+ 前缘高光边。"
+    },
+    {
+      "name": "portal",
+      "file": "portal.png",
+      "displaySize": [64, 96],
+      "aspect": 0.6667,
+      "bbox": {"w": 144, "h": 216, "center": [127.5, 127.5]},
+      "luma": 188.0,
+      "wcagVsFloor": 3.48,
+      "gain": [1.55, 24],
+      "postprocess": "先提亮再饱和度 ×1.25；主版本再叠加 HSV 明度 V 曲线到 188",
+      "alt_punchy": {"luma": 166.3, "wcagVsFloor": 2.73},
+      "raw": "_raw/raw_portal.png",
+      "note": "竖长椭圆传送法阵：深色石环 + 双圈青环 + 中心亮核 + 4 枚菱形符文块。第一版被豆包画成正圆，要求压成 0.67:1 后重出。"
+    }
+  ]
+}

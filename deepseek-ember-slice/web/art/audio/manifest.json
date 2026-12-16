@@ -1,0 +1,10 @@
+{
+  "bgm-f1": "art/audio/bgm-f1.ogg",
+  "bgm-f2": "art/audio/bgm-f2.ogg",
+  "bgm-f3": "art/audio/bgm-f3.ogg",
+  "boss1": "art/audio/boss1.ogg",
+  "boss2": "art/audio/boss2.ogg",
+  "boss3": "art/audio/boss3.ogg",
+  "win": "art/audio/win.ogg",
+  "death": "art/audio/death.ogg"
+}

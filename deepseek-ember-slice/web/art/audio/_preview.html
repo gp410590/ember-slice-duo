@@ -1,0 +1,29 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>元素地牢 · BGM 试听</title>
+<style>
+  body{background:#12121a;color:#d8d8e8;font:15px/1.6 "Segoe UI",system-ui;max-width:760px;margin:32px auto;padding:0 16px}
+  h1{font-size:20px;font-weight:600;letter-spacing:.04em}
+  .row{border-bottom:1px solid #26263a;padding:14px 0}
+  .row b{display:inline-block;min-width:150px;color:#9fd0ff}
+  .row small{color:#7a7a94}
+  audio{width:100%;margin-top:8px;filter:invert(.92) hue-rotate(180deg)}
+</style>
+<h1>元素地牢 · 原创 BGM 试听</h1>
+<p><small>全部为 numpy 程序合成，无采样库。BGM 可无缝循环，win/death 为单次短句。</small></p>
+<div id="list"></div>
+<script>
+const tracks = [
+  ["bgm-f1.ogg", "bgm-f1", "第一层 · 灰烬地牢", "D 小调 96 BPM · 70.0s"],
+  ["bgm-f2.ogg", "bgm-f2", "第二层 · 熔火回廊", "A 弗里几亚 128 BPM · 67.5s"],
+  ["bgm-f3.ogg", "bgm-f3", "第三层 · 以太圣殿", "F# 小调 80 BPM · 72.0s"],
+  ["boss1.ogg", "boss1", "BOSS1 · 灰烬监工", "D 小调 148 BPM · 64.9s"],
+  ["boss2.ogg", "boss2", "BOSS2 · 熔心魔像", "140 BPM · 65.1s"],
+  ["boss3.ogg", "boss3", "BOSS3 · 以太之核", "F# 小调 112 BPM · 64.3s"],
+  ["win.ogg", "win", "通关", "D 大调 · 8.6s"],
+  ["death.ogg", "death", "阵亡", "D 小调 · 8.0s"],
+];
+document.getElementById("list").innerHTML = tracks.map(([f, k, t, m]) => `
+  <div class="row"><b>${t}</b><code>${k}</code> <small>${m}</small>
+  <audio controls preload="none" src="${f}"></audio></div>`).join("");
+</script>

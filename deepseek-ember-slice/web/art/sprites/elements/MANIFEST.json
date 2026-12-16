@@ -1,0 +1,63 @@
+{
+  "set": "elements-f0",
+  "version": 1,
+  "created": "2026-12-13",
+  "view": "topdown",
+  "canvas": "256x256 透明底，主体居中于 (128,128)",
+  "outline": "外 4px 深色 (20,18,36)，由本地管线补画在剪影外侧",
+  "source": "豆包 2.1 Pro（高）· 工作模式 · 一张图出四颗同框（纯白底、等大、横排、互不接触）→ _raw/finish_gems.py 按连通域切成四张 → 每张按 HSV 明度曲线提亮",
+  "pipeline": "_raw/finish_gems.py _raw/raw_gems.png . earth,water,wind,fire  （切图 + 补洞 + 4px 描边 + 缩放到最大边 180 + 居中）",
+  "note": "四颗同框出图后按连通域切分再各自居中；风那颗原图带 5 粒飘散碎光，属独立连通域，未并入（26px 下会变成噪点）。",
+  "items": [
+    {
+      "name": "earth",
+      "file": "earth.png",
+      "bbox": {"x0": 34, "y0": 38, "x1": 222, "y1": 219, "w": 188, "h": 181},
+      "anchor": {"x": 128, "y": 128},
+      "display": 26,
+      "color": "#D9A441 / #F2D08A / #8A6320",
+      "luma": 158.0,
+      "wcagVsFloor": 2.46,
+      "liftGamma": 0.47,
+      "shape": "琥珀金，棱角偏硬（平面多），最稳最沉"
+    },
+    {
+      "name": "water",
+      "file": "water.png",
+      "bbox": {"x0": 34, "y0": 36, "x1": 222, "y1": 220, "w": 188, "h": 184},
+      "anchor": {"x": 128, "y": 128},
+      "display": 26,
+      "color": "#3FA9D9 / #9FE0F5 / #1D5F80",
+      "luma": 158.0,
+      "wcagVsFloor": 2.44,
+      "liftGamma": 0.52,
+      "shape": "青蓝，边角圆润，高光更宽"
+    },
+    {
+      "name": "wind",
+      "file": "wind.png",
+      "bbox": {"x0": 63, "y0": 34, "x1": 193, "y1": 222, "w": 130, "h": 188},
+      "anchor": {"x": 128, "y": 128},
+      "display": 26,
+      "color": "#7FD6B0 / #C8F5E2 / #2F7F66",
+      "luma": 168.0,
+      "wcagVsFloor": 2.70,
+      "liftGamma": 0.69,
+      "shape": "薄荷绿，细长斜棱、方向感强（最大边 188，短边 130，是四颗里唯一的瘦长形）"
+    },
+    {
+      "name": "fire",
+      "file": "fire.png",
+      "bbox": {"x0": 52, "y0": 34, "x1": 204, "y1": 222, "w": 152, "h": 188},
+      "anchor": {"x": 128, "y": 128},
+      "display": 26,
+      "color": "#E8552F / #FFB07A / #7A2410",
+      "luma": 134.5,
+      "wcagVsFloor": 2.03,
+      "liftGamma": 0.12,
+      "shape": "橙红，棱角锋利，中心熔芯最亮（均值最低但内部最亮）"
+    }
+  ],
+  "floorRef": "../../bg/f0/start.png 均值 RGB(88,90,152)，sRGB 明度 94.1，相对亮度 0.1167",
+  "rejected": "首版 fire 明度 110（四颗里最暗，与「火最亮」相反），已按 HSV 明度曲线提到 134.5；fire 无法在不洗白红色的前提下达到 170+。"
+}

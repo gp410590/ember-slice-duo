@@ -1,0 +1,101 @@
+{
+  "files": [
+    {
+      "file": "bgm-f1.ogg",
+      "sec": 70.0,
+      "rate": 44100,
+      "ch": 2,
+      "peak_dbfs": -4.94,
+      "rms_dbfs": -18.67,
+      "seam_jump": 0.0002,
+      "median_step": 0.00339,
+      "seam_ratio": 0.06,
+      "kb": 1178.8
+    },
+    {
+      "file": "bgm-f2.ogg",
+      "sec": 67.5,
+      "rate": 44100,
+      "ch": 2,
+      "peak_dbfs": -4.1,
+      "rms_dbfs": -18.68,
+      "seam_jump": 0.00242,
+      "median_step": 0.0082,
+      "seam_ratio": 0.29,
+      "kb": 1121.1
+    },
+    {
+      "file": "bgm-f3.ogg",
+      "sec": 72.0,
+      "rate": 44100,
+      "ch": 2,
+      "peak_dbfs": -3.79,
+      "rms_dbfs": -18.68,
+      "seam_jump": 0.00097,
+      "median_step": 0.01008,
+      "seam_ratio": 0.1,
+      "kb": 1289.2
+    },
+    {
+      "file": "boss1.ogg",
+      "sec": 64.86,
+      "rate": 44100,
+      "ch": 2,
+      "peak_dbfs": -3.84,
+      "rms_dbfs": -18.18,
+      "seam_jump": 0.00461,
+      "median_step": 0.00964,
+      "seam_ratio": 0.48,
+      "kb": 1082.4
+    },
+    {
+      "file": "boss2.ogg",
+      "sec": 65.14,
+      "rate": 44100,
+      "ch": 2,
+      "peak_dbfs": -5.09,
+      "rms_dbfs": -17.92,
+      "seam_jump": 0.00344,
+      "median_step": 0.00819,
+      "seam_ratio": 0.42,
+      "kb": 1080.8
+    },
+    {
+      "file": "boss3.ogg",
+      "sec": 64.29,
+      "rate": 44100,
+      "ch": 2,
+      "peak_dbfs": -4.13,
+      "rms_dbfs": -18.18,
+      "seam_jump": 0.00465,
+      "median_step": 0.00642,
+      "seam_ratio": 0.72,
+      "kb": 1105.7
+    },
+    {
+      "file": "win.ogg",
+      "sec": 8.6,
+      "rate": 44100,
+      "ch": 2,
+      "peak_dbfs": -3.58,
+      "rms_dbfs": -18.65,
+      "seam_jump": 0.0,
+      "median_step": 0.00569,
+      "seam_ratio": 0.0,
+      "kb": 162.2
+    },
+    {
+      "file": "death.ogg",
+      "sec": 8.0,
+      "rate": 44100,
+      "ch": 2,
+      "peak_dbfs": -4.72,
+      "rms_dbfs": -19.49,
+      "seam_jump": 2e-05,
+      "median_step": 0.00342,
+      "seam_ratio": 0.01,
+      "kb": 132.4
+    }
+  ],
+  "total_mb": 6.98
+}

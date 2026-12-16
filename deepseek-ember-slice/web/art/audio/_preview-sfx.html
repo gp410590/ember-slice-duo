@@ -1,0 +1,30 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>元素地牢 · SFX 试听（探针 3 条）</title>
+<style>
+  body{background:#12121a;color:#d8d8e8;font:15px/1.6 "Segoe UI",system-ui;max-width:780px;margin:32px auto;padding:0 16px}
+  h1{font-size:20px;font-weight:600;letter-spacing:.04em}
+  .hint{color:#8a8aa0;font-size:13px}
+  .row{border-bottom:1px solid #26263a;padding:14px 0}
+  .row b{display:inline-block;min-width:170px;color:#9fd0ff}
+  .row code{color:#c8b07a}
+  .row small{color:#7a7a94;display:block;margin:2px 0 6px}
+  audio{width:100%;margin-top:4px;filter:invert(.92) hue-rotate(180deg)}
+  .tag{display:inline-block;font-size:11px;padding:1px 6px;border-radius:3px;background:#2a2a3e;color:#9a9ab8;margin-left:6px;vertical-align:1px}
+  footer{margin:28px 0 48px;color:#6e6e88;font-size:12px}
+</style>
+<h1>元素地牢 · SFX 试听 <span class="tag">音频探针 audio-002</span></h1>
+<p class="hint">三条全部 numpy 代码合成（无采样库），Ogg Vorbis q6 / 44.1k / 单声道，解码实测峰值 −12dBFS。
+建议连着点几下，听“能不能分辨、会不会糊在一起”。</p>
+<div id="list"></div>
+<footer>接线在游戏侧由总控完成；这里只验声音本身。要改音色改 <code>gen_sfx.py</code> 重新跑，不要手动剪音频。</footer>
+<script>
+const sfx = [
+  ["sfx/sfx-atk-melee-01.ogg", "atk.melee", "近战挥砍（主力版）", "0.34s · 刃风 2.2k→760Hz + 低频体量", "听：挥出去的重量感够不够，会不会太“嘶”"],
+  ["sfx/sfx-hit-enemy-light.ogg", "hit.enemy.light", "小怪受击（脆）", "0.14s · 5k 瞬态 + 木质感 tok", "听：够不够短、够不够“打到东西”，会不会和挥砍糊在一起"],
+  ["sfx/sfx-crit.ogg", "hit.crit", "暴击（叠在受击之上）", "0.38s · 双瞬态 + 上扬 zing + 金属余韵", "听：叠在受击上时能不能明显听出“这一下不一样”"],
+];
+document.getElementById("list").innerHTML = sfx.map(([src, key, title, meta, ask]) => `
+  <div class="row"><b>${title}</b><code>${key}</code> <small>${meta}　|　${ask}</small>
+  <audio controls preload="none" src="${src}"></audio></div>`).join("");
+</script>

@@ -1,0 +1,50 @@
+{
+  "bgm-f1": {
+    "label": "灰烬地牢",
+    "seconds": 70.0,
+    "bytes": 1207107,
+    "secs_render": 10.3
+  },
+  "bgm-f2": {
+    "label": "熔火回廊",
+    "seconds": 67.5,
+    "bytes": 1148030,
+    "secs_render": 4.8
+  },
+  "bgm-f3": {
+    "label": "以太圣殿",
+    "seconds": 72.0,
+    "bytes": 1320148,
+    "secs_render": 16.3
+  },
+  "boss1": {
+    "label": "BOSS1 · 灰烬监工",
+    "seconds": 64.86,
+    "bytes": 1108365,
+    "secs_render": 4.1
+  },
+  "boss2": {
+    "label": "BOSS2 · 熔心魔像",
+    "seconds": 65.14,
+    "bytes": 1106697,
+    "secs_render": 4.6
+  },
+  "boss3": {
+    "label": "BOSS3 · 以太之核",
+    "seconds": 64.29,
+    "bytes": 1132219,
+    "secs_render": 12.6
+  },
+  "win": {
+    "label": "通关",
+    "seconds": 8.6,
+    "bytes": 166067,
+    "secs_render": 0.9
+  },
+  "death": {
+    "label": "阵亡",
+    "seconds": 8.0,
+    "bytes": 135616,
+    "secs_render": 1.1
+  }
+}

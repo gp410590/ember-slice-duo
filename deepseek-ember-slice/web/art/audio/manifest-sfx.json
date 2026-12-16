@@ -1,0 +1,37 @@
+{
+  "_meta": {
+    "generated": "2026-12-13",
+    "by": "audio 会话（信箱 audio-002 探针单）",
+    "pipeline": "gen_sfx.py（numpy 合成 → ffmpeg 编 Ogg Vorbis q6）",
+    "format": "Ogg Vorbis -q:a 6 / 44100 Hz / 单声道",
+    "loudness_rule": "解码实测峰值 <= -12.0 dBFS；RMS 见各条 notes（瞬态音做不到又 -12 又 -20，这里保峰值安全）",
+    "scope": "探针 3 条。A1/A2 其余条目等 audio-003 单；接线由总控做。"
+  },
+  "atk.melee": {
+    "file": "art/audio/sfx/sfx-atk-melee-01.ogg",
+    "duration_s": 0.34,
+    "peak_dbfs": -12.0,
+    "rms_dbfs": -23.6,
+    "attack_ms": 0.0,
+    "variants": ["sfx-atk-melee-01"],
+    "notes": "刃风主角：起手 2.2k 噪声下坠到 760Hz，叠 88Hz 低频体量与极轻金属边；0ms 有近脉冲起音保证打击同步。RMS 比受击类低约 2dB，是挥空音的正常比例；嫌弱旋钮在 gen_sfx.py 的 LIMIT_DRIVE['sfx-atk-melee-01']。"
+  },
+  "hit.enemy.light": {
+    "file": "art/audio/sfx/sfx-hit-enemy-light.ogg",
+    "duration_s": 0.14,
+    "peak_dbfs": -12.1,
+    "rms_dbfs": -20.9,
+    "attack_ms": 0.0,
+    "variants": ["sfx-hit-enemy-light"],
+    "notes": "脆短：5k 瞬态 + 560→300Hz 木质感 tok + 1.5k 中频 + 少量 150Hz 厚度；尾巴 0.14s。"
+  },
+  "hit.crit": {
+    "file": "art/audio/sfx/sfx-crit.ogg",
+    "duration_s": 0.38,
+    "peak_dbfs": -12.0,
+    "rms_dbfs": -21.3,
+    "attack_ms": 0.0,
+    "variants": ["sfx-crit"],
+    "notes": "叠在普通受击之上用：双瞬态（0/18ms）+ 1.4k→3.2k 上扬 zing + 3100/4650/6200Hz 金属余韵 + 低频重击；高频质心 5.6k，能穿出来。"
+  }
+}

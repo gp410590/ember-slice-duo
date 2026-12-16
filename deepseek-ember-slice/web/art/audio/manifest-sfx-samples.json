@@ -1,0 +1,117 @@
+{
+  "swing": {
+    "files": [
+      "sfx/sfx-swing-01.ogg",
+      "sfx/sfx-swing-02.ogg",
+      "sfx/sfx-swing-03.ogg"
+    ]
+  },
+  "hit": {
+    "files": [
+      "sfx/sfx-hit-01.ogg",
+      "sfx/sfx-hit-02.ogg",
+      "sfx/sfx-hit-03.ogg"
+    ]
+  },
+  "heavy": {
+    "files": [
+      "sfx/sfx-heavy-01.ogg",
+      "sfx/sfx-heavy-02.ogg",
+      "sfx/sfx-heavy-03.ogg"
+    ]
+  },
+  "kill": {
+    "files": [
+      "sfx/sfx-kill-01.ogg",
+      "sfx/sfx-kill-02.ogg",
+      "sfx/sfx-kill-03.ogg"
+    ]
+  },
+  "shoot": {
+    "files": [
+      "sfx/sfx-shoot-01.ogg",
+      "sfx/sfx-shoot-02.ogg"
+    ]
+  },
+  "arrow": {
+    "files": [
+      "sfx/sfx-arrow-01.ogg",
+      "sfx/sfx-arrow-02.ogg"
+    ]
+  },
+  "dash": {
+    "files": [
+      "sfx/sfx-dash-01.ogg",
+      "sfx/sfx-dash-02.ogg"
+    ]
+  },
+  "hurt": {
+    "files": [
+      "sfx/sfx-hurt-01.ogg",
+      "sfx/sfx-hurt-02.ogg"
+    ]
+  },
+  "pickup": {
+    "files": [
+      "sfx/sfx-pickup-01.ogg"
+    ]
+  },
+  "coin": {
+    "files": [
+      "sfx/sfx-coin-01.ogg"
+    ]
+  },
+  "react": {
+    "files": [
+      "sfx/sfx-react-01.ogg",
+      "sfx/sfx-react-02.ogg"
+    ]
+  },
+  "boom": {
+    "files": [
+      "sfx/sfx-boom-01.ogg"
+    ]
+  },
+  "chime": {
+    "files": [
+      "sfx/sfx-chime-01.ogg"
+    ]
+  },
+  "buy": {
+    "files": [
+      "sfx/sfx-buy-01.ogg"
+    ]
+  },
+  "full": {
+    "files": [
+      "sfx/sfx-full-01.ogg"
+    ]
+  },
+  "dead": {
+    "files": [
+      "sfx/sfx-dead-01.ogg"
+    ]
+  },
+  "chest": {
+    "files": [
+      "sfx/sfx-chest-01.ogg"
+    ]
+  },
+  "door": {
+    "files": [
+      "sfx/sfx-door-01.ogg"
+    ]
+  },
+  "boss": {
+    "files": [
+      "sfx/sfx-boss-01.ogg"
+    ]
+  },
+  "_meta": {
+    "source": "Mixkit Free Sound Effects + 本地合成（gen_sfx 工具链）",
+    "license": "Mixkit Free License 免费商用无需署名；合成为自产，无版权问题",
+    "round": 2,
+    "note": "manifest 结构: 事件键 -> {files:[相对 art/audio 的路径]}; 游戏里同键优先播采样，缺文件回退程序化音。",
+    "why": "2026-12-13 按主人逐条听感重挑：挥砍只要刃风、受击要更重、爆炸要短、UI 类改合成。"
+  }
+}

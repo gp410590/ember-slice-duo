@@ -1,0 +1,28 @@
+SHA256 checksums
+================
+
+Release assets (2026-12-16)
+---------------------------
+
+A · ChatGPT《元素地牢 · 群星归位》v1.0
+79999bbfebd6e84feedf11ab4d47d8b637771f9bd122d05187d9f2e978fc5b79  元素地牢-群星归位-Windows.zip
+b8aac7575f7b73a1d658ef67ea47b94ba5413cdc3a8aa45202fa63624ef5a356  元素地牢-群星归位-web.zip
+
+A · 原始单文件网页（未压缩；仅供核对）
+71ede1e61f19a1eea9d959aad3f78d5337cd8bf065e89a45c0abb6d7f7fc23bd  元素地牢-群星归位.html
+
+B · DeepSeek《元素地牢 / EmberSlice》full26
+569aa290abc4983870a4f9a62d91ae25d101d7402efc6e7763e5c50207eef046  EmberSlice-full26-win64.zip
+c285ffd4e3c4d417674ca3b9bc58fa65d92aef253aa50a9128e666a88bce1919  EmberSlice-full26-web.zip
+
+B · full26 Electron package internals
+E22CEFFC8991B4C10186468AEA9583C230C3199083E6AB773E634B2A35ABDF4E  EmberSlice.exe
+9458E52958F2B146598A77A9199F53BFBB0B0857A1B5B73EE502F61A8173323D  resources/app.asar
+
+Note
+----
+The checksums for the A · Windows zip and raw HTML are of the files ChatGPT
+delivered on 2026-12-16. The A · web zip was repacked from that raw HTML by
+the repository maintainer so it can be downloaded as a single archive.
+The B · Windows zip was repacked from the final local build folder; the EXE
+and app.asar inside it match the hashes published in the project.

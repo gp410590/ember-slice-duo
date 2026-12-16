@@ -1,0 +1,176 @@
+{
+  "_meta": {
+    "round": 2,
+    "note": "第二轮候选，未启用；apply_sfx2.py 会把选中的改成正式名"
+  },
+  "candidates": [
+    {
+      "event": "swing",
+      "file": "sfx/alt-swing-01.ogg",
+      "mixkit_id": 1489,
+      "why": "whoosh 干净，无撞击尾",
+      "peak_dbfs": -14.0,
+      "dur_s": 0.32
+    },
+    {
+      "event": "swing",
+      "file": "sfx/alt-swing-02.ogg",
+      "mixkit_id": 1492,
+      "why": "whoosh 偏低频",
+      "peak_dbfs": -14.5,
+      "dur_s": 0.32
+    },
+    {
+      "event": "swing",
+      "file": "sfx/alt-swing-03.ogg",
+      "mixkit_id": 1714,
+      "why": "whoosh 短促",
+      "peak_dbfs": -14.2,
+      "dur_s": 0.32
+    },
+    {
+      "event": "hit",
+      "file": "sfx/alt-hit-01.ogg",
+      "mixkit_id": 2198,
+      "why": "punch 轻",
+      "peak_dbfs": -13.9,
+      "dur_s": 0.18
+    },
+    {
+      "event": "hit",
+      "file": "sfx/alt-hit-02.ogg",
+      "mixkit_id": 2151,
+      "why": "punch 中",
+      "peak_dbfs": -14.0,
+      "dur_s": 0.18
+    },
+    {
+      "event": "hit",
+      "file": "sfx/alt-hit-03.ogg",
+      "mixkit_id": 2149,
+      "why": "punch 短",
+      "peak_dbfs": -14.2,
+      "dur_s": 0.18
+    },
+    {
+      "event": "heavy",
+      "file": "sfx/alt-heavy-01.ogg",
+      "mixkit_id": 1143,
+      "why": "impact 低沉重",
+      "peak_dbfs": -13.9,
+      "dur_s": 0.42
+    },
+    {
+      "event": "heavy",
+      "file": "sfx/alt-heavy-02.ogg",
+      "mixkit_id": 2804,
+      "why": "impact 闷",
+      "peak_dbfs": -14.0,
+      "dur_s": 0.42
+    },
+    {
+      "event": "heavy",
+      "file": "sfx/alt-heavy-03.ogg",
+      "mixkit_id": 1279,
+      "why": "impact 厚",
+      "peak_dbfs": -14.0,
+      "dur_s": 0.42
+    },
+    {
+      "event": "kill",
+      "file": "sfx/alt-kill-01.ogg",
+      "mixkit_id": 2182,
+      "why": "impact 破",
+      "peak_dbfs": -14.0,
+      "dur_s": 0.38
+    },
+    {
+      "event": "kill",
+      "file": "sfx/alt-kill-02.ogg",
+      "mixkit_id": 2589,
+      "why": "impact 软",
+      "peak_dbfs": -14.1,
+      "dur_s": 0.55
+    },
+    {
+      "event": "kill",
+      "file": "sfx/alt-kill-03.ogg",
+      "mixkit_id": 2655,
+      "why": "impact 碎",
+      "peak_dbfs": -13.9,
+      "dur_s": 0.55
+    },
+    {
+      "event": "shoot",
+      "file": "sfx/alt-shoot-01.ogg",
+      "mixkit_id": 2154,
+      "why": "punch 脆",
+      "peak_dbfs": -14.3,
+      "dur_s": 0.26
+    },
+    {
+      "event": "shoot",
+      "file": "sfx/alt-shoot-02.ogg",
+      "mixkit_id": 2184,
+      "why": "punch 短促",
+      "peak_dbfs": -13.9,
+      "dur_s": 0.26
+    },
+    {
+      "event": "arrow",
+      "file": "sfx/alt-arrow-01.ogg",
+      "mixkit_id": 1490,
+      "why": "whoosh 细",
+      "peak_dbfs": -14.0,
+      "dur_s": 0.26
+    },
+    {
+      "event": "arrow",
+      "file": "sfx/alt-arrow-02.ogg",
+      "mixkit_id": 1486,
+      "why": "whoosh 轻",
+      "peak_dbfs": -13.8,
+      "dur_s": 0.26
+    },
+    {
+      "event": "hurt",
+      "file": "sfx/alt-hurt-01.ogg",
+      "mixkit_id": 2174,
+      "why": "punch 闷",
+      "peak_dbfs": -13.9,
+      "dur_s": 0.34
+    },
+    {
+      "event": "hurt",
+      "file": "sfx/alt-hurt-02.ogg",
+      "mixkit_id": 2163,
+      "why": "punch 厚",
+      "peak_dbfs": -13.9,
+      "dur_s": 0.34
+    },
+    {
+      "event": "hurt",
+      "file": "sfx/alt-hurt-03.ogg",
+      "mixkit_id": 2141,
+      "why": "punch 钝",
+      "peak_dbfs": -14.1,
+      "dur_s": 0.34
+    },
+    {
+      "event": "react",
+      "file": "sfx/alt-react-01.ogg",
+      "mixkit_id": 2908,
+      "why": "impact 短炸",
+      "peak_dbfs": -14.2,
+      "dur_s": 0.34
+    },
+    {
+      "event": "react",
+      "file": "sfx/alt-react-02.ogg",
+      "mixkit_id": 2902,
+      "why": "impact 小炸",
+      "peak_dbfs": -14.0,
+      "dur_s": 0.34
+    }
+  ]
+}

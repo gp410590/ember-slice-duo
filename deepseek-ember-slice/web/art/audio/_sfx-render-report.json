@@ -1,0 +1,29 @@
+[
+  {
+    "name": "sfx-atk-melee-01",
+    "file": "sfx/sfx-atk-melee-01.ogg",
+    "duration_s": 0.34,
+    "peak_dbfs_decoded": -12.0,
+    "mean_dbfs_decoded": -23.6,
+    "attack_ms_to_90pct": 0.11,
+    "bytes": 7569
+  },
+  {
+    "name": "sfx-hit-enemy-light",
+    "file": "sfx/sfx-hit-enemy-light.ogg",
+    "duration_s": 0.14,
+    "peak_dbfs_decoded": -12.1,
+    "mean_dbfs_decoded": -20.9,
+    "attack_ms_to_90pct": 0.43,
+    "bytes": 5640
+  },
+  {
+    "name": "sfx-crit",
+    "file": "sfx/sfx-crit.ogg",
+    "duration_s": 0.38,
+    "peak_dbfs_decoded": -12.0,
+    "mean_dbfs_decoded": -21.3,
+    "attack_ms_to_90pct": 0.57,
+    "bytes": 8517
+  }
+]
