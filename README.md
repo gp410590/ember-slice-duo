@@ -19,8 +19,8 @@
 
 | Release 附件 | 对应版本 | 类型 | 平台 |
 |---|---|---|---|
-| `元素地牢-群星归位-Windows.zip` | A · ChatGPT | 完整 Electron 解压即玩包（约 206 MB） | Windows x64 |
-| `元素地牢-群星归位-web.zip` | A · ChatGPT | 单文件网页版 HTML 的压缩包（约 95 MB），解压后浏览器打开 | 浏览器 |
+| `ChatGPT-StarlightReturn-Windows.zip` | A · ChatGPT | 完整 Electron 解压即玩包（约 206 MB），解压后进入 `群星归位/`，双击 `EmberSlice.exe` | Windows x64 |
+| `ChatGPT-StarlightReturn-web.zip` | A · ChatGPT | 单文件网页版 HTML 的压缩包（约 95 MB），解压后浏览器打开 | 浏览器 |
 | `EmberSlice-full26-win64.zip` | B · DeepSeek | 完整 Electron 解压即玩包（约 162 MB） | Windows x64 |
 | `EmberSlice-full26-web.zip` | B · DeepSeek | 浏览器版（work + art 目录，约 19 MB），解压后建议用本地 HTTP 服务打开 `work/floor1.html` | 浏览器 |
 
